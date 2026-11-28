@@ -1,0 +1,18 @@
+{
+  "name": "Article-to-Video Engine",
+  "short_name": "Article Video",
+  "lang": "ur-Latn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071e20",
+  "theme_color": "#092b2a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
